@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  backend:
+    build: 
+      context: ./Server
+      dockerfile: Dockerfile
+    ports:
+      - "5000:80"
+    volumes:
+      - ./Server/etc:/app/etc
+    environment:
+      - TABLE_PATH=/app/etc/table.csv
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ASPNETCORE_URLS=http://+:80
+
+  frontend:
+    build:
+      context: ./Client
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend

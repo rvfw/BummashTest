@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "BummashTest.src.controller.ForgingsCalculationController",
+    "Method": "Calculate",
+    "RelativePath": "api/calculate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dataDto",
+        "Type": "BummashTest.src.model.DataDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
